@@ -55,7 +55,7 @@ ref를 사용하는 방법은 크게 `문자열 Attribute 사용` , `콜백 함�
 
   * **(!)** 컴포넌트의 렌더링이 모두 끝난 후에야 refs가 정의된다. 그러므로 렌더링이 모두 끝난 후에 refs를 사용해야 하며, 만약 그 전에 사용하려 한다면, 아래와 같이 refs 이후의 값이 정의되어 있지 않다는 오류를 볼 수 있다.
 
-    ![스크린샷 2017-10-23 오전 11.00.58](/Users/kakaogames/Documents/공부/React/정리/이미지/ref 에러메세지.png) 
+    ![](https://github.com/MoonGyeongHyeon/React_Study/blob/master/Documents/Study/React/Summary/Image/ref%20%EC%97%90%EB%9F%AC%EB%A9%94%EC%84%B8%EC%A7%80.png) 
 
 
 
