@@ -16,7 +16,7 @@
 
 
 
-###전체 과정
+### 전체 과정
 
 ![Component Lifecycle](/Users/kakaogames/Documents/공부/React/정리/이미지/Component Lifecycle.png)
 
