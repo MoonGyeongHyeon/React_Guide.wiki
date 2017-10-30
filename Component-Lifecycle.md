@@ -18,7 +18,7 @@
 
 ### 전체 과정
 
-![Component Lifecycle](/Users/kakaogames/Documents/공부/React/정리/이미지/Component Lifecycle.png)
+![](https://github.com/MoonGyeongHyeon/React_Study/blob/master/Documents/Study/React/Summary/Image/Component%20Lifecycle.png)
 
 
 
