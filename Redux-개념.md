@@ -51,7 +51,7 @@ MVC 패턴은 Controller, Model, View 이 3가지 개념으로 이뤄져 있다.
 
 
 
-###본론으로
+### 본론으로
 
 **Redux**는 위에서 설명된 **Flux 아키텍쳐**를 좀 더 편하게 사용할 수 있도록 해주는 라이브러리이다.![Redux 이용, 문제 해결](/Users/kakaogames/Documents/공부/React/정리/이미지/Redux 이용, 문제 해결.png)
 
